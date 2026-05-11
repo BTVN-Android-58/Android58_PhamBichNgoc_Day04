@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android 58 PhamBichNgoc Day04</string>
+    <string name="detail">Detail</string>
+    <string name="free_wifi">Free Wifi</string>
+    <item name="textDetail" type="id"/>
+</resources>
